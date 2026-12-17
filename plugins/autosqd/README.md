@@ -22,6 +22,19 @@ On older Claude Code versions:
 - **AutoSQD connector**: the hosted AutoSQD MCP server at `https://autosqd.com/api/mcp`. Sign-in uses OAuth with your AutoSQD account the first time a tool is used.
 - **autosqd-garage skill**: tells Claude how to find the right vehicle or project, and requires explicit confirmation before every write.
 
+## What the tools can do
+
+AutoSQD's tools read and change data in the signed-in user's own garage. In plain words:
+
+- **Read:** vehicle ownership history, projects, jobs, guides, maintenance schedules, technical data, parts, tools, purchases, photos, documents and comments, plus public community projects for comparison.
+- **Create and edit:** vehicle-history entries, projects, jobs, events, goals, comments, time logs, references, parts, tools, purchases, maintenance schedules, guides, technical data and odometer readings.
+- **Upload:** job photos and private receipt or invoice evidence (original files the user provides).
+- **Delete or remove:** archive jobs; remove parts and tools from a job; void purchases; detach evidence; unlink photos and jobs from events. Archived jobs and earlier guide versions can be restored, and detaching evidence never deletes the original file.
+- **Publish and share:** create a project as PUBLIC when the user explicitly asks and confirms; editing an already-public project, or adding photos to it, changes public content and can notify that project's followers. Create share links to the user's projects (a link never changes a project's visibility).
+- **Not possible:** sending email or messages, making payments or purchases, changing account access or permissions, and reading other users' private data.
+
+Every create, edit, delete, upload or publish is summarized and needs the user's explicit confirmation before it runs.
+
 ## Safety
 
 - Every change is summarized and needs your confirmation before it is saved.
