@@ -1,6 +1,6 @@
-# AutoSQD for Claude
+# Auto[SQD] for Claude
 
-Your garage, connected. Read your AutoSQD vehicle ownership history and project context, and keep jobs, service records, maintenance schedules, guides, parts and tools up to date from Claude.
+Your garage, connected. Read your Auto[SQD] vehicle ownership history and project context, and keep jobs, service records, maintenance schedules, guides, parts and tools up to date from Claude.
 
 ## Install
 
@@ -19,12 +19,12 @@ On older Claude Code versions:
 
 ## What's included
 
-- **AutoSQD connector**: the hosted AutoSQD MCP server at `https://autosqd.com/api/mcp`. Sign-in uses OAuth with your AutoSQD account the first time a tool is used.
+- **Auto[SQD] connector**: the hosted Auto[SQD] MCP server at `https://autosqd.com/api/mcp`. Sign-in uses OAuth with your Auto[SQD] account the first time a tool is used.
 - **autosqd-garage skill**: tells Claude how to find the right vehicle or project, and requires explicit confirmation before every write.
 
 ## What the tools can do
 
-AutoSQD's tools read and change data in the signed-in user's own garage. In plain words:
+Auto[SQD]'s tools read and change data in the signed-in user's own garage. In plain words:
 
 - **Read:** vehicle ownership history, projects, jobs, guides, maintenance schedules, technical data, parts, tools, purchases, photos, documents and comments, plus public community projects for comparison.
 - **Create and edit:** vehicle-history entries, projects, jobs, events, goals, comments, time logs, references, parts, tools, purchases, maintenance schedules, guides, technical data and odometer readings.
@@ -41,7 +41,7 @@ Every create, edit, delete, upload or publish is summarized and needs the user's
 - New projects are private by default. A public project is created only when you ask and confirm it.
 - Edits to an existing public project can change its public content.
 - Private documents and evidence stay scoped to your account.
-- AutoSQD does not read your email or make purchases through this integration.
+- Auto[SQD] does not read your email or make purchases through this integration.
 
 ## Try it
 

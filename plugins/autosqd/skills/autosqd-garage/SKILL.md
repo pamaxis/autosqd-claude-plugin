@@ -1,11 +1,11 @@
 ---
 name: autosqd-garage
-description: Works with the user's AutoSQD garage through the AutoSQD connector. Use when the user asks about their vehicles, ownership history, cars they own or sold, a vehicle or restoration project, jobs, maintenance schedules, service history, oil changes, repairs, parts, tools, receipts, odometer readings, or wants to record, log, plan or update any of these in AutoSQD.
+description: Works with the user's Auto[SQD] garage through the Auto[SQD] connector (also written AutoSQD). Use when the user asks about their vehicles, ownership history, cars they own or sold, a vehicle or restoration project, jobs, maintenance schedules, service history, oil changes, repairs, parts, tools, receipts, odometer readings, or wants to record, log, plan or update any of these in Auto[SQD].
 ---
 
-# AutoSQD garage
+# Auto[SQD] garage
 
-The AutoSQD connector reads and updates the connected user's own garage: vehicle ownership history, vehicle projects, jobs, service history, maintenance schedules, guides, parts, tools, purchases, photos and events. Everything is scoped to the signed-in account.
+The Auto[SQD] connector reads and updates the connected user's own garage: vehicle ownership history, vehicle projects, jobs, service history, maintenance schedules, guides, parts, tools, purchases, photos and events. Everything is scoped to the signed-in account.
 
 ## Finding the right project
 

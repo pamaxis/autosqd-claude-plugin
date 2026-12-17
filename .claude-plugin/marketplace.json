@@ -5,14 +5,14 @@
     "url": "https://autosqd.com"
   },
   "metadata": {
-    "description": "Official AutoSQD plugin for Claude."
+    "description": "Official Auto[SQD] plugin for Claude."
   },
   "plugins": [
     {
       "name": "autosqd",
       "source": "./plugins/autosqd",
-      "description": "AutoSQD garage: read, create, edit, archive and share vehicle projects, jobs and service records, with confirmation before every change.",
-      "version": "1.0.4",
+      "description": "Auto[SQD] garage: read, create, edit, archive and share vehicle projects, jobs and service records, with confirmation before every change.",
+      "version": "1.0.5",
       "author": {
         "name": "Pawel Szarlat",
         "url": "https://autosqd.com"

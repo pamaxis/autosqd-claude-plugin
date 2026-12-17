@@ -1,4 +1,4 @@
-# AutoSQD workflows
+# Auto[SQD] workflows
 
 Read-only requests need no confirmation. Every write follows the confirmation sequence in SKILL.md.
 
