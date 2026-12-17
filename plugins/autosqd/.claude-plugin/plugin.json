@@ -1,0 +1,20 @@
+{
+  "name": "autosqd",
+  "version": "1.0.2",
+  "description": "Read your AutoSQD garage and maintain vehicle projects, ownership history, jobs and service records with confirmation before writes.",
+  "author": {
+    "name": "Pawel Szarlat",
+    "url": "https://autosqd.com"
+  },
+  "homepage": "https://autosqd.com",
+  "repository": "https://github.com/pamaxis/autosqd-claude-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "vehicles",
+    "garage",
+    "maintenance",
+    "projects",
+    "service-history"
+  ],
+  "privacyPolicyUrl": "https://autosqd.com/privacy-policy"
+}

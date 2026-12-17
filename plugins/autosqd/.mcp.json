@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autosqd": {
+      "type": "http",
+      "url": "https://autosqd.com/api/mcp"
+    }
+  }
+}

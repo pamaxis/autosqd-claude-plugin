@@ -1,0 +1,31 @@
+{
+  "name": "autosqd",
+  "owner": {
+    "name": "Pawel Szarlat",
+    "url": "https://autosqd.com"
+  },
+  "metadata": {
+    "description": "Official AutoSQD plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "autosqd",
+      "source": "./plugins/autosqd",
+      "description": "Read your AutoSQD garage and maintain vehicle projects, ownership history, jobs and service records with confirmation before writes.",
+      "version": "1.0.2",
+      "author": {
+        "name": "Pawel Szarlat",
+        "url": "https://autosqd.com"
+      },
+      "homepage": "https://autosqd.com",
+      "category": "productivity",
+      "keywords": [
+        "vehicles",
+        "garage",
+        "maintenance",
+        "projects",
+        "service-history"
+      ]
+    }
+  ]
+}
