@@ -1,6 +1,6 @@
-# AutoSQD for Claude
+# Auto[SQD] for Claude
 
-Your garage, connected. This repository hosts the AutoSQD plugin for Claude: the AutoSQD connector (`https://autosqd.com/api/mcp`) plus the `autosqd-garage` skill.
+Your garage, connected. This repository hosts the Auto[SQD] plugin for Claude: the AutoSQD connector (`https://autosqd.com/api/mcp`) plus the `autosqd-garage` skill.
 
 ## Install
 
