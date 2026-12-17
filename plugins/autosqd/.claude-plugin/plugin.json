@@ -16,5 +16,6 @@
     "projects",
     "service-history"
   ],
-  "privacyPolicyUrl": "https://autosqd.com/privacy-policy"
+  "privacyPolicyUrl": "https://autosqd.com/privacy-policy",
+  "icon": ".claude-plugin/icon.png"
 }
