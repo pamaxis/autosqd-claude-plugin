@@ -13,7 +13,6 @@ Auto[SQD] is listed in Claude's directory, both as a plugin and as a connector.
 
 ### Claude Code
 
-
 ```
 /plugin install autosqd --marketplace pamaxis/autosqd-claude-plugin
 ```
