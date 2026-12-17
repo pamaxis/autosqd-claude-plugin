@@ -12,7 +12,7 @@
       "name": "autosqd",
       "source": "./plugins/autosqd",
       "description": "Read your AutoSQD garage and maintain vehicle projects, ownership history, jobs and service records with confirmation before writes.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Pawel Szarlat",
         "url": "https://autosqd.com"

@@ -1,6 +1,6 @@
 {
   "name": "autosqd",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Read your AutoSQD garage and maintain vehicle projects, ownership history, jobs and service records with confirmation before writes.",
   "author": {
     "name": "Pawel Szarlat",
@@ -17,5 +17,6 @@
     "service-history"
   ],
   "privacyPolicyUrl": "https://autosqd.com/privacy-policy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "AutoSQD"
 }
