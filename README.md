@@ -4,7 +4,15 @@ Your garage, connected. This repository hosts the Auto[SQD] plugin for Claude: t
 
 ## Install
 
-In Claude Code:
+### Claude (web, desktop and mobile)
+
+Auto[SQD] is listed in Claude's directory, both as a plugin and as a connector.
+
+- **Connector:** in Claude, open **Settings → Connectors → Browse connectors**, search for **Auto[SQD]**, select **Connect**, and sign in with your Auto[SQD] account.
+- **Plugin** (connector plus the `autosqd-garage` skill): open **Plugins** in Claude, search for **Auto[SQD]**, and select **Add**.
+
+### Claude Code
+
 
 ```
 /plugin install autosqd --marketplace pamaxis/autosqd-claude-plugin

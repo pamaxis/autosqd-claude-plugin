@@ -12,7 +12,7 @@
       "name": "autosqd",
       "source": "./plugins/autosqd",
       "description": "Auto[SQD] garage: read, create, edit, archive and share vehicle projects, jobs and service records, with confirmation before every change.",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": {
         "name": "Pawel Szarlat",
         "url": "https://autosqd.com"
