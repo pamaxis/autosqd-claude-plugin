@@ -16,7 +16,9 @@ Read-only requests need no confirmation. Every write follows the confirmation se
 | Log time spent | confirm → `create_job_time_log` |
 | Record a purchase already made | confirm → `create_job_purchase`, optionally `allocate_job_purchase` |
 | Attach a receipt or evidence | user-provided file or existing project document → confirm → `upload_job_evidence` or `link_job_evidence` |
-| Add photos to a job | `create_job_photo_upload_slots` → upload → `commit_job_photo_uploads` (or `upload_job_photo` for one file) |
+| Add photos to a job | look at each photo and write its description (SKILL.md, "Photos need a description") → confirm → `create_job_photo_upload_slots` with a `description` per file → upload → `commit_job_photo_uploads` (or `upload_job_photo` with `description` for one file) |
+| Add photos to an event | describe each photo → confirm → `create_event_photo_upload_slots` with a `description` per file → upload → `commit_event_photo_uploads` |
+| Describe gallery photos that have no description | `photo_descriptions_v1` prompt: `list_photos_missing_description` → confirm the scope once → `start_photo_description_run` → `set_photo_descriptions` per batch, summary after each → `end_photo_description_run` |
 | Set up recurring maintenance | `get_maintenance_context` → confirm → `create_maintenance_schedule` |
 | Write or restore a how-to guide for a job | `get_job_guide_context` → confirm → `save_job_guide` / `restore_job_guide` |
 | Record technical data (torque specs, fluids, capacities) | `get_technical_data_context` → confirm → `save_technical_data` |
@@ -30,3 +32,5 @@ Read-only requests need no confirmation. Every write follows the confirmation se
 - "Summarize the jobs and maintenance for my Boxster project."
 - "Record that I changed the oil on 2026-11-01 at 100000 km. Ask me to confirm first."
 - "Add a sold 1998 BMW 328i to my history, without creating a project."
+- "Add these three photos to the sill repair job, with a short description of each."
+- "Describe my gallery photos that have no description yet."
