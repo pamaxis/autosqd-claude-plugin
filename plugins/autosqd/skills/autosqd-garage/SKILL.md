@@ -27,6 +27,18 @@ Every tool that changes data takes a `confirmed` argument. Follow this sequence 
 
 If the user changes any detail after the summary, show the updated summary and confirm again.
 
+## Photos need a description
+
+Every photo upload needs a description: `upload_job_photo` takes `description`, and every file in `create_job_photo_upload_slots` or `create_event_photo_upload_slots` takes its own `description`. Uploads without one are refused.
+
+1. Look at each photo before uploading it, then write 1-2 plain sentences (10-300 characters) saying what it shows: the area of the car, the parts and their condition, and the stage (before, in progress, after). Example: "Front left caliper removed, new braided hose fitted to the hard line."
+2. Never mention number plates or registration numbers, VINs, addresses, place or business names, people's names, or text from documents or screens. If a person is visible, say "a person" at most.
+3. Optional `tags`: up to 6 from engine, engine bay, interior, exterior, underside, bodywork, rust, paint, welding, wheels, brakes, suspension, exhaust, electrical, wiring, fuel system, cooling, gearbox, trim, glass, part, tool, workshop, before, in progress, after, damage.
+4. A receipt, invoice or other paperwork is not a gallery photo: attach it with `upload_job_evidence` instead.
+5. Include the descriptions in the confirmation summary, so the user can correct them before the upload. Descriptions show on the project's public photos when the project and photo are public.
+
+To describe photos that are already in the gallery without a description, use the `photo_descriptions_v1` workflow prompt (`list_photos_missing_description`, then `start_photo_description_run` once the user confirms the scope, `set_photo_descriptions` per batch with a short summary after each, and `end_photo_description_run` when done or when the user says stop). It never changes descriptions the user wrote.
+
 ## Visibility and privacy
 
 - New projects are private. Keep them private unless the user explicitly asks for public.
